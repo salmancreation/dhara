@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+ingestion/raw/
+ingestion/fetch.log
+__pycache__/
+.env*
+.DS_Store
+docs/PRD.md
+.claude/
+*.tsbuildinfo
+AGENTS.md
+apps/web/CLAUDE.md
+next-env.d.ts

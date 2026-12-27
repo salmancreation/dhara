@@ -1,0 +1,13 @@
+{
+  "name": "dhara",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "data": "python3 ingestion/parse.py",
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "lint": "npm run lint -w web",
+    "typecheck": "npm run typecheck -ws",
+    "test": "npm run test -ws --if-present"
+  }
+}

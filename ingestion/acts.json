@@ -1,0 +1,142 @@
+[
+ {
+  "id": 367,
+  "slug": "constitution",
+  "titleBn": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+  "lang": "mixed",
+  "unit": "অনুচ্ছেদ"
+ },
+ {
+  "id": 11,
+  "slug": "penal-code",
+  "titleBn": "দণ্ডবিধি, ১৮৬০",
+  "lang": "en"
+ },
+ {
+  "id": 75,
+  "slug": "crpc",
+  "titleBn": "ফৌজদারি কার্যবিধি, ১৮৯৮",
+  "lang": "en"
+ },
+ {
+  "id": 12,
+  "slug": "police-act",
+  "titleBn": "পুলিশ আইন, ১৮৬১",
+  "lang": "en"
+ },
+ {
+  "id": 24,
+  "slug": "evidence-act",
+  "titleBn": "সাক্ষ্য আইন, ১৮৭২",
+  "lang": "en"
+ },
+ {
+  "id": 26,
+  "slug": "contract-act",
+  "titleBn": "চুক্তি আইন, ১৮৭২",
+  "lang": "en"
+ },
+ {
+  "id": 36,
+  "slug": "specific-relief",
+  "titleBn": "সুনির্দিষ্ট প্রতিকার আইন, ১৮৭৭",
+  "lang": "en"
+ },
+ {
+  "id": 46,
+  "slug": "negotiable-instruments",
+  "titleBn": "হস্তান্তরযোগ্য দলিল আইন (NI Act), ১৮৮১",
+  "lang": "en"
+ },
+ {
+  "id": 48,
+  "slug": "transfer-of-property",
+  "titleBn": "সম্পত্তি হস্তান্তর আইন, ১৮৮২",
+  "lang": "en"
+ },
+ {
+  "id": 86,
+  "slug": "cpc",
+  "titleBn": "দেওয়ানি কার্যবিধি, ১৯০৮",
+  "lang": "en"
+ },
+ {
+  "id": 88,
+  "slug": "limitation",
+  "titleBn": "তামাদি আইন, ১৯০৮",
+  "lang": "en",
+  "scheduleMissing": true
+ },
+ {
+  "id": 90,
+  "slug": "registration",
+  "titleBn": "নিবন্ধন আইন, ১৯০৮",
+  "lang": "en"
+ },
+ {
+  "id": 305,
+  "slug": "muslim-family-laws",
+  "titleBn": "মুসলিম পারিবারিক আইন অধ্যাদেশ, ১৯৬১",
+  "lang": "en"
+ },
+ {
+  "id": 476,
+  "slug": "muslim-marriage-registration",
+  "titleBn": "মুসলিম বিবাহ ও তালাক (নিবন্ধন) আইন, ১৯৭৪",
+  "lang": "en"
+ },
+ {
+  "id": 834,
+  "slug": "legal-aid",
+  "titleBn": "আইনগত সহায়তা প্রদান আইন, ২০০০",
+  "lang": "bn"
+ },
+ {
+  "id": 835,
+  "slug": "nari-shishu",
+  "titleBn": "নারী ও শিশু নির্যাতন দমন আইন, ২০০০",
+  "lang": "bn"
+ },
+ {
+  "id": 952,
+  "slug": "labour",
+  "titleBn": "বাংলাদেশ শ্রম আইন, ২০০৬",
+  "lang": "bn"
+ },
+ {
+  "id": 1011,
+  "slug": "rti",
+  "titleBn": "তথ্য অধিকার আইন, ২০০৯",
+  "lang": "bn"
+ },
+ {
+  "id": 1014,
+  "slug": "consumer",
+  "titleBn": "ভোক্তা অধিকার সংরক্ষণ আইন, ২০০৯",
+  "lang": "bn"
+ },
+ {
+  "id": 1063,
+  "slug": "domestic-violence",
+  "titleBn": "পারিবারিক সহিংসতা (প্রতিরোধ ও সুরক্ষা) আইন, ২০১০",
+  "lang": "bn"
+ },
+ {
+  "id": 1256,
+  "slug": "dowry",
+  "titleBn": "যৌতুক নিরোধ আইন, ২০১৮",
+  "lang": "bn"
+ },
+ {
+  "id": 1444,
+  "slug": "family-courts",
+  "titleBn": "পারিবারিক আদালত আইন, ২০২৩",
+  "lang": "bn"
+ },
+ {
+  "id": 1710,
+  "slug": "cyber",
+  "titleBn": "সাইবার সুরক্ষা আইন, ২০২৬",
+  "lang": "bn"
+ }
+]

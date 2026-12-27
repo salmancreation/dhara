@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff; --surface: #eef3f6; --ink: #16202b; --muted: #4a5866;
+  --primary: #0b4f6c; --on-primary: #ffffff; --deep: #0b4f6c; --flow: #8fd0e6;
+  --verified: #1b6b3a; --caution: #8a5300; --danger: #a32020; --on-danger: #ffffff;
+  --line: #d5dfe6; --reading: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1720; --surface: #192533; --ink: #e8eef3; --muted: #a9b8c6;
+    --primary: #7cc6e0; --on-primary: #08222e; --deep: #0c3e55; --flow: #8fd0e6;
+    --verified: #6fd093; --caution: #f0b65a; --danger: #ff8d8d; --on-danger: #2b0707;
+    --line: #2c3b4c;
+  }
+}
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-primary: var(--primary); --color-on-primary: var(--on-primary); --color-deep: var(--deep); --color-flow: var(--flow);
+  --color-verified: var(--verified); --color-caution: var(--caution); --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger); --color-line: var(--line);
+  --font-sans: "Hind Siliguri", system-ui, sans-serif;
+  --font-law: "Noto Serif Bengali", Georgia, serif;
+}
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.65; font-size: 17px; overflow-wrap: break-word; }
+  :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+  h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
+}
+@layer components {
+  .wrap { width: 100%; max-width: 64rem; margin-inline: auto; padding-inline: 1rem; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .5rem 1.1rem; border-radius: 10px; font-weight: 600; transition: transform .15s, background-color .15s; cursor: pointer; }
+  .btn:active { transform: scale(.97); }
+  .btn-primary { background: var(--primary); color: var(--on-primary); }
+  .btn-soft { background: var(--surface); color: var(--ink); }
+  .row { display: flex; align-items: center; gap: .9rem; min-height: 56px; padding: .7rem .25rem; border-bottom: 1px solid var(--line); transition: background-color .15s, padding .2s; }
+  .row:hover { background: var(--surface); padding-inline: .75rem; }
+  .numeral { font-family: var(--font-law); font-weight: 700; color: var(--primary); font-variant-numeric: tabular-nums; flex: none; min-width: 3.5rem; font-size: 1.5rem; line-height: 1.2; }
+  .law-text { font-family: var(--font-law); font-size: var(--reading); line-height: 1.75; }
+  .law-text p { margin-bottom: .8em; }
+  .chip { display: inline-block; font-size: .85rem; font-weight: 600; border: 1.5px solid currentColor; border-radius: 999px; padding: 0 .65rem; }
+}
+
+/* একটিই সাজানো মুহূর্ত: হোমে মাত্রা টানা হয়, তার থেকে ধারা নামে */
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.1s cubic-bezier(.6,0,.2,1) forwards; }
+.draw-2 { animation-delay: .35s; }
+.draw-3 { animation-delay: .6s; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.rise { animation: rise .2s ease-out both; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+dialog.sheet { margin: auto auto 0; width: min(100%, 28rem); max-width: 100%; border: 0; border-radius: 16px 16px 0 0; background: var(--bg); color: var(--ink); padding: 1.25rem; }
+dialog.sheet[open] { animation: sheet .2s ease-out; }
+dialog.sheet::backdrop { background: rgb(5 15 25 / .6); }
+@media (min-width: 640px) { dialog.sheet { margin: auto; border-radius: 16px; } }
+@keyframes sheet { from { transform: translateY(30px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition: none !important; scroll-behavior: auto !important; }
+}

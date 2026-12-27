@@ -1,0 +1,209 @@
+[
+ {
+  "slug": "constitution",
+  "titleBn": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+  "titleOriginal": "The Constitution of the People‌‌‍’s Republic of Bangladesh",
+  "lang": "mixed",
+  "unit": "অনুচ্ছেদ",
+  "checkedAt": "2026-12-27",
+  "count": 167
+ },
+ {
+  "slug": "penal-code",
+  "titleBn": "দণ্ডবিধি, ১৮৬০",
+  "titleOriginal": "1The Penal Code, 1860",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 557
+ },
+ {
+  "slug": "crpc",
+  "titleBn": "ফৌজদারি কার্যবিধি, ১৮৯৮",
+  "titleOriginal": "The Code of Criminal Procedure, 1898",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 510
+ },
+ {
+  "slug": "police-act",
+  "titleBn": "পুলিশ আইন, ১৮৬১",
+  "titleOriginal": "1The Police Act, 1861",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 52
+ },
+ {
+  "slug": "evidence-act",
+  "titleBn": "সাক্ষ্য আইন, ১৮৭২",
+  "titleOriginal": "1The Evidence Act, 1872",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 182
+ },
+ {
+  "slug": "contract-act",
+  "titleBn": "চুক্তি আইন, ১৮৭২",
+  "titleOriginal": "1The Contract Act, 1872",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 195
+ },
+ {
+  "slug": "specific-relief",
+  "titleBn": "সুনির্দিষ্ট প্রতিকার আইন, ১৮৭৭",
+  "titleOriginal": "The Specific Relief Act, 1877",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 52
+ },
+ {
+  "slug": "negotiable-instruments",
+  "titleBn": "হস্তান্তরযোগ্য দলিল আইন (NI Act), ১৮৮১",
+  "titleOriginal": "The Negotiable Instruments Act, 1881",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 169
+ },
+ {
+  "slug": "transfer-of-property",
+  "titleBn": "সম্পত্তি হস্তান্তর আইন, ১৮৮২",
+  "titleOriginal": "1The Transfer of Property Act, 1882",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 155
+ },
+ {
+  "slug": "cpc",
+  "titleBn": "দেওয়ানি কার্যবিধি, ১৯০৮",
+  "titleOriginal": "The Code of Civil Procedure, 1908",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 165
+ },
+ {
+  "slug": "limitation",
+  "titleBn": "তামাদি আইন, ১৯০৮",
+  "titleOriginal": "The Limitation Act, 1908",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 29
+ },
+ {
+  "slug": "registration",
+  "titleBn": "নিবন্ধন আইন, ১৯০৮",
+  "titleOriginal": "The Registration Act, 1908",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 110
+ },
+ {
+  "slug": "muslim-family-laws",
+  "titleBn": "মুসলিম পারিবারিক আইন অধ্যাদেশ, ১৯৬১",
+  "titleOriginal": "The Muslim Family Laws Ordinance, 1961",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 14
+ },
+ {
+  "slug": "muslim-marriage-registration",
+  "titleBn": "মুসলিম বিবাহ ও তালাক (নিবন্ধন) আইন, ১৯৭৪",
+  "titleOriginal": "The Muslim Marriages and Divorces (Registration) Act, 1974",
+  "lang": "en",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 18
+ },
+ {
+  "slug": "legal-aid",
+  "titleBn": "আইনগত সহায়তা প্রদান আইন, ২০০০",
+  "titleOriginal": "আইনগত সহায়তা প্রদান আইন, ২০০০",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 40
+ },
+ {
+  "slug": "nari-shishu",
+  "titleBn": "নারী ও শিশু নির্যাতন দমন আইন, ২০০০",
+  "titleOriginal": "নারী ও শিশু নির্যাতন দমন আইন, ২০০০",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 43
+ },
+ {
+  "slug": "labour",
+  "titleBn": "বাংলাদেশ শ্রম আইন, ২০০৬",
+  "titleOriginal": "বাংলাদেশ শ্রম আইন, ২০০৬",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 368
+ },
+ {
+  "slug": "rti",
+  "titleBn": "তথ্য অধিকার আইন, ২০০৯",
+  "titleOriginal": "তথ্য অধিকার আইন, ২০০৯",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 37
+ },
+ {
+  "slug": "consumer",
+  "titleBn": "ভোক্তা অধিকার সংরক্ষণ আইন, ২০০৯",
+  "titleOriginal": "ভোক্তা অধিকার সংরক্ষণ আইন, ২০০৯",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 82
+ },
+ {
+  "slug": "domestic-violence",
+  "titleBn": "পারিবারিক সহিংসতা (প্রতিরোধ ও সুরক্ষা) আইন, ২০১০",
+  "titleOriginal": "পারিবারিক সহিংসতা (প্রতিরোধ ও সুরক্ষা) আইন, ২০১০",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 37
+ },
+ {
+  "slug": "dowry",
+  "titleBn": "যৌতুক নিরোধ আইন, ২০১৮",
+  "titleOriginal": "যৌতুক নিরোধ আইন, ২০১৮",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 11
+ },
+ {
+  "slug": "family-courts",
+  "titleBn": "পারিবারিক আদালত আইন, ২০২৩",
+  "titleOriginal": "পারিবারিক আদালত আইন, ২০২৩",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 31
+ },
+ {
+  "slug": "cyber",
+  "titleBn": "সাইবার সুরক্ষা আইন, ২০২৬",
+  "titleOriginal": "সাইবার সুরক্ষা আইন, ২০২৬",
+  "lang": "bn",
+  "unit": "ধারা",
+  "checkedAt": "2026-12-27",
+  "count": 51
+ }
+]

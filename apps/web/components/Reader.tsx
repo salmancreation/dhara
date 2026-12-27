@@ -1,5 +1,6 @@
 "use client";
 import { useState, useSyncExternalStore } from "react";
+import { toBnDigits, translateLinks } from "@dhara/core";
 import glossary from "../../../content/glossary/terms.json";
 import { read, subscribe, toggle, type Saved } from "@/lib/saved";
 
@@ -12,6 +13,23 @@ function Glossed({ text }: { text: string }) {
     const hit = i % 2 ? terms.find((x) => x.t.toLowerCase() === part.toLowerCase()) : null;
     return hit ? <Term key={i} word={part} why={hit.why} /> : part;
   });
+}
+
+function GoogleTranslate({ original, note }: { original: string[]; note: string }) {
+  const links = translateLinks(original);
+  return (
+    <div className="rounded-[10px] bg-surface p-4">
+      <p className="mb-3">{note}</p>
+      <div className="flex flex-wrap gap-2">
+        {links.map((href, i) => (
+          <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            Google অনুবাদে পড়ুন{links.length > 1 ? ` (অংশ ${toBnDigits(i + 1)})` : ""}
+          </a>
+        ))}
+      </div>
+      <p className="mt-3 text-sm text-caution">যন্ত্রের অনানুষ্ঠানিক অনুবাদ, কেউ যাচাই করেননি। “না”, “ব্যতীত” বা শর্ত উল্টে যেতে পারে। বিরোধ হলে মূল আইনই প্রামাণ্য।</p>
+    </div>
+  );
 }
 
 function Term({ word, why }: { word: string; why: string }) {
@@ -66,8 +84,12 @@ export function Reader({ item, lang, original, plain }: { item: Omit<Saved, "tex
             <div className="law-text">{plain.text.map((p, i) => <p key={i}><Glossed text={p} /></p>)}</div>
             {plain.partial && <p className="text-caution">আরও শর্ত আছে, মূল আইন দেখুন।</p>}
           </>
-        ) : <p className="rounded-[10px] bg-surface p-4">এই ধারার সহজ বাংলা এখনো তৈরি হয়নি। মূল আইন দেখুন, বা ১৬৬৯৯-এ ফোন করে বুঝে নিন।</p>)}
-        {tab === "অনুবাদ" && <p className="rounded-[10px] bg-surface p-4">পূর্ণ অনুবাদ এখনো তৈরি হয়নি।</p>}
+        ) : lang === "bn" ? (
+          <p className="rounded-[10px] bg-surface p-4">এই ধারার সহজ বাংলা এখনো তৈরি হয়নি। মূল আইন দেখুন, বা ১৬৬৯৯-এ ফোন করে বুঝে নিন।</p>
+        ) : (
+          <GoogleTranslate original={original} note="সহজ বাংলা এখনো তৈরি হয়নি। চাইলে Google-এর সাধারণ বাংলা অনুবাদ দেখতে পারেন; এটি সহজ করে লেখা নয়।" />
+        ))}
+        {tab === "অনুবাদ" && <GoogleTranslate original={original} note="নিজস্ব পূর্ণ অনুবাদ এখনো তৈরি হয়নি। বোতামে চাপলে এই ধারার লেখা Google Translate-এ খুলবে।" />}
       </div>
 
       <div className="mt-5 flex flex-wrap gap-2">

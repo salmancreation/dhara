@@ -1,5 +1,5 @@
 // খোলা পাতা ও জরুরি পথ offline-এ রাখে। Network আগে, না পেলে cache।
-const CACHE = "dhara-v1";
+const CACHE = "dhara-v2";
 const ROOT = new URL("./", self.location).pathname;
 const CORE = ["", "sahajjo/", "songrokkhito/", "favicon.svg", "manifest.webmanifest"].map((p) => ROOT + p);
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())));

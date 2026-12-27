@@ -23,7 +23,7 @@ jobs:
       - run: npm run build
       - run: touch apps/web/out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
-        with: { path: apps/web/out, include-hidden-files: true }
+        with: { path: apps/web/out }
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: build
